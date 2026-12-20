@@ -3,7 +3,7 @@ Uma calculadora que recebe os engredientes da receita, o custo de cada e a quant
 
 ## Licença e direitos autorais
 
-Copyright © 2026 [Seu nome]. Todos os direitos reservados.
+Copyright © 2026 Orlando Ramos Neto. Todos os direitos reservados.
 
 Este projeto possui código-fonte disponibilizado publicamente para fins de consulta e acompanhamento de seu desenvolvimento.
 
