@@ -1,0 +1,230 @@
+/* Estilos da Seção Principal e Ingredientes */
+
+.main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+    flex-grow: 1;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.titulo-secao h2 {
+    font-size: 1.4rem;
+    color: var(--text_color);
+}
+
+.descricao-curta {
+    color: #666;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+/* Container Principal dos Ingredientes */
+.ingredientes {
+    background-color: var(--ingredientes_background_color);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px var(--shadow_color);
+    margin-bottom: 25px;
+}
+
+.cabecalho-ingredientes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.cabecalho-ingredientes h3 {
+    font-size: 1.2rem;
+    color: #444;
+}
+
+#btn-adicionar {
+    background-color: var(--accent_color);
+    color: white;
+    border: none;
+    font-size: 1.5rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#btn-adicionar:hover {
+    background-color: var(--accent_color_hover);
+    transform: scale(1.05);
+}
+
+.dica-medida {
+    font-size: 0.85rem;
+    color: #555;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+/* Lista Dinâmica de Ingredientes */
+.container-ingredientes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Blocos Individuais de Ingredientes (.elementos) */
+.elementos {
+    background-color: var(--element_background_color);
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid var(--border_color);
+    box-shadow: 0 2px 5px var(--shadow_color);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.ingrediente-numero {
+    font-weight: bold;
+    color: var(--header_color);
+    font-size: 0.95rem;
+}
+
+.btn-remover {
+    background: transparent;
+    border: none;
+    color: var(--danger_color);
+    font-size: 1.4rem;
+    cursor: pointer;
+    line-height: 1;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.btn-remover:hover {
+    background-color: #fceae8;
+}
+
+/* Campos de Formulário Grid */
+.campos-ingrediente {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.campo label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #555;
+}
+
+.campo input {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.campo input:focus {
+    border-color: var(--header_color);
+}
+
+.card-footer {
+    margin-top: 12px;
+    text-align: right;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.custo-item-valor {
+    color: #27ae60;
+}
+
+/* Painel de Resultados */
+.painel-resultados {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px var(--shadow_color);
+    border: 1px solid var(--border_color);
+}
+
+.painel-resultados h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.cards-resultado {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.card-resultado {
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.custo-total {
+    background-color: #eef3ff;
+    border: 1px solid #c5d7fe;
+}
+
+.preco-venda {
+    background-color: #eafaf1;
+    border: 1px solid #a3e9c4;
+}
+
+.card-resultado .label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.card-resultado strong {
+    font-size: 1.6rem;
+    margin: 5px 0;
+}
+
+.custo-total strong {
+    color: #152db0;
+}
+
+.preco-venda strong {
+    color: #27ae60;
+}
+
+.card-resultado small {
+    font-size: 0.75rem;
+    color: #777;
+}

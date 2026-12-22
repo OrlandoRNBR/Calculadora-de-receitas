@@ -1,0 +1,89 @@
+/* ============================================================
+   RODAPÉ - Responsivo para PC e Mobile
+   ============================================================ */
+
+.rodape {
+    background-color: var(--header_color);
+    color: var(--header_text_color);
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.rodape-conteudo {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+@media (min-width: 768px) {
+    .rodape-conteudo {
+        grid-template-columns: 2fr 1fr;
+        gap: 40px;
+    }
+}
+
+.rodape-informacoes p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+}
+
+.rodape-informacoes a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.rodape-informacoes a:hover {
+    color: #fff;
+}
+
+.rodape-redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.rodape-redes a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.rodape-redes a:hover {
+    background: #fff;
+    color: var(--header_color);
+    transform: translateY(-3px);
+}
+
+.rodape-redes svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Ajuste para mobile - centralizar redes abaixo do texto */
+@media (max-width: 767px) {
+    .rodape-conteudo {
+        text-align: center;
+    }
+    
+    .rodape-informacoes {
+        margin-bottom: 20px;
+    }
+    
+    .rodape-redes {
+        justify-content: center;
+    }
+}

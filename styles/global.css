@@ -1,0 +1,33 @@
+/* CSS Global e Variáveis */
+:root {
+    --header_color: #152db0;
+    --header_text_color: #ffffff;
+    --ingredientes_background_color: #f9decd;
+    --element_background_color: #ffffff;
+    --accent_color: #27ae60;
+    --accent_color_hover: #219150;
+    --danger_color: #e74c3c;
+    --text_color: #2c3e50;
+    --border_color: #dcdde1;
+    --shadow_color: rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+html,
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    background-color: #f5f6fa;
+    color: var(--text_color);
+    line-height: 1.5;
+}

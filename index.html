@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Receitas</title>
+    <!-- Folha de Estilos -->
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+    <!-- Cabeçalho Principal -->
+    <header class="cabessario">
+        <h1>Calculadora de Receitas</h1>
+        <button id="btn-menu" aria-label="Abrir menu de informações" title="Menu de Ajuda">☰</button>
+    </header>
+
+    <!-- Modal / Painel Informativo do Menu -->
+    <div id="menu-info" class="menu-info escondido">
+        <div class="menu-info-conteudo">
+            <button id="btn-fechar-menu" class="btn-fechar">&times;</button>
+            <h2>ℹ️ Como Funciona a Calculadora</h2>
+            <p><strong>Preencha os dados de cada ingrediente:</strong></p>
+            <ul>
+                <li><strong>Nome:</strong> Identificação do ingrediente (ex: Farinha).</li>
+                <li><strong>Peso Comprado:</strong> Quantidade total comprada na embalagem (ex: 1000g ou 1000ml).</li>
+                <li><strong>Valor Pago (R$):</strong> Quanto você pagou pela embalagem fechada.</li>
+                <li><strong>Peso Usado:</strong> Quanto você usou na receita (ex: 250g ou 250ml).</li>
+            </ul>
+            <p class="nota-unidade">💡 <strong>Dica de Unidade:</strong> Você pode usar gramas (g), mililitros (ml) ou unidades. Apenas certifique-se de usar a <em>mesma unidade</em> no peso comprado e no peso usado!</p>
+            <p><strong>Cálculo do Preço de Venda:</strong> O preço ideal sugerido é calculado para que o custo da sua receita represente exatamente <strong>30% do valor final de venda</strong> (Margem CMV de 30%).</p>
+        </div>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <main class="main">
+        <div class="titulo-secao">
+            <h2>Calcule o Custo e o Preço Ideal de Venda</h2>
+            <p class="descricao-curta">Adicione os ingredientes abaixo para calcular o custo total e o valor de venda recomendado.</p>
+        </div>
+
+        <!-- Seção de Ingredientes -->
+        <section class="ingredientes">
+            <div class="cabecalho-ingredientes">
+                <h3>Produtos / Ingredientes</h3>
+                <button id="btn-adicionar" title="Adicionar novo ingrediente">+</button>
+            </div>
+            
+            <p class="dica-medida">
+                ℹ️ Use a mesma unidade de medida no peso comprado e no peso usado (ex: gramas com gramas, ml com ml).
+            </p>
+
+            <!-- Container onde as linhas de ingredientes serão inseridas dinamicamente -->
+            <div id="container-ingredientes" class="container-ingredientes">
+                <!-- O JavaScript criará e gerenciará os elementos aqui -->
+            </div>
+        </section>
+
+        <!-- Painel de Exibição dos Resultados -->
+        <section id="painel-resultados" class="painel-resultados">
+            <h2>📊 Resumo dos Cálculos</h2>
+            <div class="cards-resultado">
+                <div class="card-resultado custo-total">
+                    <span class="label">Custo Total da Receita</span>
+                    <strong id="res-custo-total">R$ 0,00</strong>
+                    <small>Soma do custo de todos os ingredientes</small>
+                </div>
+
+                <div class="card-resultado preco-venda">
+                    <span class="label">Preço Sugerido de Venda</span>
+                    <strong id="res-preco-venda">R$ 0,00</strong>
+                    <small>Considerando Custo = 30% do Preço de Venda</small>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Script Principal JavaScript -->
+    <script src="src/main.js"></script>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <div class="rodape-informacoes">
+                <p>&copy; 2026 Orlando Ramos Neto. Todos os direitos reservados.</p>
+                <p>Contato: <a href="mailto:orlandoramosneto@gmail.com">orlandoramosneto@gmail.com</a></p>
+            </div>
+            <div class="rodape-redes">
+                <a href="https://www.instagram.com/orlandornbr/" target="_blank" rel="noopener" aria-label="Instagram @orlandornbr">
+                    <img src="https://cdn.simpleicons.org/instagram/FFFFFF" width="20" height="20" alt="Instagram" loading="lazy">
+                </a>
+                <a href="https://github.com/OrlandoRNBR" target="_blank" rel="noopener" aria-label="GitHub perfil OrlandoRNBR">
+                    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="20" height="20" alt="GitHub" loading="lazy">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
